@@ -1,4 +1,4 @@
-# Folio PDF — Third-Party Dependency Notices
+# Folio PDF - Third-Party Dependency Notices
 
 Folio PDF runs strictly locally and offline. Core workflows do not upload documents, collect telemetry, or depend on Adobe software/accounts.
 

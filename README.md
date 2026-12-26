@@ -1,33 +1,33 @@
 # Folio PDF
 
-An independent, **100% offline** Windows desktop PDF suite with zero subscriptions, zero accounts, zero telemetry, and zero cloud uploads.
+An offline Windows desktop PDF app with no subscriptions, accounts, telemetry, or cloud uploads.
 
-Built with Electron, React, TypeScript, Mozilla PDF.js, and a local Python PDF engine bundled into a single standalone Windows installer.
+Built with Electron, React, TypeScript, Mozilla PDF.js, and a local Python PDF engine bundled into one standalone Windows installer.
 
-> **Independent project:** Folio PDF is not affiliated with, endorsed by, or sponsored by Adobe Inc.
+> Folio PDF is an independent project and is not affiliated with or endorsed by Adobe Inc.
 
-## Download (Windows 10/11 64-bit)
+## Download (Windows 10/11, 64-bit)
 
-Download the latest standalone installer from the **[Releases](https://github.com/prahas12/folio-pdf/releases)** page (or **[Direct Download — v1.1.1](https://github.com/prahas12/folio-pdf/releases/download/v1.1.1/Folio-PDF-Setup-1.1.1.exe)**):
+Download the installer from **[Releases](https://github.com/prahas12/folio-pdf/releases)** or grab **[Folio-PDF-Setup-1.1.1.exe](https://github.com/prahas12/folio-pdf/releases/download/v1.1.1/Folio-PDF-Setup-1.1.1.exe)** directly.
 
-- **Installer:** `Folio-PDF-Setup-1.1.1.exe` (140.0 MB — includes the full offline engine; no Python or Node.js required)
+- **File size:** 140.0 MB (includes the full offline engine, no Python or Node.js needed)
 - **SHA-256:** `7FB21531BA07A213C8E7FBAF1F690EC61C416DA6A3E4DC3A9923373522A28B64`
 
-### SmartScreen Note
-Because this free community build is not code-signed with a paid certificate, Windows SmartScreen may display *"Windows protected your PC"* on first run. Verify the SHA-256 hash above matches, then click **More info → Run anyway**.
+### Windows SmartScreen
+This free build is not code-signed, so Windows SmartScreen may show *"Windows protected your PC"* the first time you run it. Check that the SHA-256 matches above, then click **More info -> Run anyway**.
 
-## Features
+## What It Does
 
-- **Reader:** Virtualized multi-tab PDF viewer, smooth cursor-anchored `Ctrl + Scroll` / pinch zoom, fit page/width, rotation, outline bookmarks, page thumbnails, interactive internal & confirmed external links, text selection/copy, fast Find (`Ctrl+F`), password-protected PDFs, and local recents/favorites history.
-- **Annotate & Fill Forms:** Highlight, freehand ink, sticky notes, undo/redo, dirty-tab guard, and interactive AcroForm filling (text, multiline, checkbox, dropdown). Edits always save to a **new copy** by default.
-- **Edit PDF:** True content-stream text replacement (`fill=None`, zero white-box overlay), multi-line **Paragraph Reflow**, **Windows system TTF font matching** (`C:\Windows\Fonts`), Add text (click-to-place), and raster image replacement.
-- **Prepare a Form:** Add/delete real AcroForm widgets (`text`, `multiline`, `checkbox`, `dropdown`) with drag-on-page placement.
-- **Organize & Convert:** Visual page reorder/rotate/duplicate/delete/extract, Split, Combine, Images → PDF, Compress (before/after report), Export to Word (`.docx`), Excel (`.xlsx` with borderless column clustering), PowerPoint (`.pptx`), and PNG.
-- **Offline Scan & OCR:** Uses Windows' built-in `Windows.Media.Ocr` to add an invisible, aligned, searchable text layer locally.
-- **Protect & Permanently Redact:** AES-256 encryption with permissions, plus permanent content/pixel/metadata redaction with **Smart PII Auto-Detect** (emails, phones, SSNs, Luhn-checked credit cards, URLs) verified independently by both PyMuPDF and `pypdf`.
-- **Sign & Verify:** Visual signature stamp (drag-on-page) and real ISO 32000-1 detached **PKCS#7/CMS** signing (`.p12`/`.pfx`), verified against RSA/ECDSA public keys and the offline **Windows Trusted Root Store**.
-- **Watermark, Headers, Footers & Bates:** Translucent rotated watermarks and 6-slot headers/footers with `{page}`, `{pages}`, `{date}`, and `{bates}` tokens.
-- **Preflight & Accessibility Check:** Audits title, `/Lang`, font embedding, low-DPI images, page geometry, `/StructTreeRoot`, form names, searchability, encryption, and signatures, with one-click metadata + `/Lang` fixer.
+- **Reading:** Multi-tab PDF viewer with virtualized pages, cursor-anchored `Ctrl + Scroll` and pinch zoom, fit page/width, rotate, outline bookmarks, page thumbnails, clickable internal links, confirmed external links, text selection/copy, fast Find (`Ctrl+F`), password-protected PDFs, and local recents/favorites.
+- **Comments & Forms:** Highlight, freehand ink, sticky notes, undo/redo, unsaved-tab warnings, and interactive AcroForm filling (text, multiline, checkbox, dropdown). Edits save to a **new copy** by default so originals stay safe.
+- **Edit PDF:** Direct content-stream text replacement (no white box cover-ups), multi-line paragraph reflow, Windows system TTF font matching (`C:\Windows\Fonts`), click-to-place Add Text, and raster image replacement.
+- **Prepare a Form:** Create or remove real AcroForm fields (text, multiline, checkbox, dropdown) by dragging on the page or entering coordinates.
+- **Organize & Export:** Reorder, rotate, duplicate, delete, or extract pages; Split and Combine PDFs; Images to PDF; Compress with before/after sizes; Export to Word (`.docx`), Excel (`.xlsx` with borderless table clustering), PowerPoint (`.pptx`), and PNG.
+- **Offline OCR:** Uses Windows' built-in `Windows.Media.Ocr` to add an invisible, aligned, searchable text layer locally.
+- **Protect & Redact:** AES-256 encryption with permissions, plus permanent redaction of text, image pixels, and metadata. Includes local PII scanning for emails, phone numbers, SSNs, Luhn-checked card numbers, and URLs, verified by both PyMuPDF and `pypdf`.
+- **Sign & Verify:** Draw or type a visual signature stamp (drag-to-place), or sign cryptographically with a `.p12`/`.pfx` certificate (ISO 32000-1 detached PKCS#7/CMS). Verification checks RSA/ECDSA integrity and the offline Windows Trusted Root Store.
+- **Watermarks, Headers, Footers & Bates:** Rotated translucent watermarks and 6-slot headers/footers with `{page}`, `{pages}`, `{date}`, and `{bates}` tokens.
+- **Preflight & Accessibility Check:** Checks title, `/Lang`, font embedding, low-DPI images, page sizes, `/StructTreeRoot`, form names, searchable text, encryption, and signatures, with a quick metadata and `/Lang` fixer.
 - **Compare PDFs:** Side-by-side visual pixel diff and text diff between two open PDFs.
 
 ## Screenshots
@@ -37,22 +37,22 @@ Because this free community build is not code-signed with a paid certificate, Wi
 ![Watermark, Headers and Bates](docs/screenshots/v11-stamp-bates.png)
 ![Preflight and Accessibility](docs/screenshots/v11-preflight.png)
 
-## Honest Limitations
+## Limitations
 
-- **Digital signature trust:** Offline verification checks cryptographic integrity and the local Windows Trusted Root Store; it does not connect to Adobe AATL lists or live OCSP/CRL/timestamp servers.
-- **No cloud e-sign routing:** There is no server-hosted envelope sharing, email signing requests, or cloud audit trail (intentionally offline).
-- **Fonts:** Embedded subset fonts not installed in `C:\Windows\Fonts` fall back to standard PDF font families during editing.
-- **Windows OCR languages:** OCR uses whichever Windows OCR language packs are installed on the user's PC.
+- **Certificate trust:** Offline verification checks signature integrity and the local Windows Trusted Root Store, not Adobe AATL lists or live OCSP/CRL/timestamp servers.
+- **No cloud signing:** No hosted envelope sharing, email signing links, or cloud audit logs.
+- **Fonts:** Embedded subset fonts missing from `C:\Windows\Fonts` fall back to standard PDF fonts when edited.
+- **OCR languages:** Depends on which Windows OCR language packs are installed on your PC.
 
 ## Build From Source
 
-Requirements: Windows 10/11 x64, Node.js 20+, Python 3.10+.
+Requires Windows 10/11 (64-bit), Node.js 20+, and Python 3.10+.
 
 ```powershell
 # 1. Install JS dependencies
 npm install
 
-# 2. Install Python backend dependencies
+# 2. Install Python dependencies
 pip install pymupdf pypdf cryptography python-docx python-pptx Pillow pyinstaller
 
 # 3. Typecheck, test, and build the app
@@ -63,13 +63,13 @@ npm run build
 # 4. Freeze the offline Python PDF engine
 npm run build:engine
 
-# 5. Package the standalone Windows installer (dist-release/Folio-PDF-Setup-1.1.1.exe)
+# 5. Package the Windows installer (dist-release/Folio-PDF-Setup-1.1.1.exe)
 $env:CSC_IDENTITY_AUTO_DISCOVERY='false'
 npx electron-builder --win --config electron-builder.yml
 ```
 
 ## License
 
-Folio PDF is free and open-source software licensed under the **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)** because it bundles PyMuPDF (MuPDF, AGPL-3.0).
+Free and open source under the **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)** because it bundles PyMuPDF (MuPDF, AGPL-3.0).
 
-See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the full list of open-source libraries and OS components.
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the full list of dependencies.

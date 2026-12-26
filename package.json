@@ -4,7 +4,7 @@
   "private": true,
   "author": "Prahas Sharma",
   "license": "AGPL-3.0-only",
-  "description": "Folio PDF — offline Windows desktop PDF suite",
+  "description": "Folio PDF - offline Windows desktop PDF suite",
   "main": "dist/main/index.js",
   "scripts": {
     "assets:pdfjs": "node scripts/copy-pdfjs-assets.mjs",
