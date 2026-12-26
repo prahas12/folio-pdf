@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist/
+dist-release/
+engine-build/
+engine-dist/
+public/pdfjs/
+coverage/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local secrets / certificates / user data
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+history.json
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log

@@ -1,0 +1,42 @@
+{
+  "name": "folio-pdf",
+  "version": "1.1.1",
+  "private": true,
+  "author": "Prahas Sharma",
+  "license": "AGPL-3.0-only",
+  "description": "Folio PDF — offline Windows desktop PDF suite",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "assets:pdfjs": "node scripts/copy-pdfjs-assets.mjs",
+    "build:renderer": "vite build",
+    "build:main": "tsc -p tsconfig.main.json",
+    "build:engine": "pyinstaller --noconfirm --onedir --console --name folio-pdf-engine --distpath engine-dist --workpath engine-build --specpath engine-build --paths scripts --hidden-import pro_v11_handlers --hidden-import ssl --collect-data docx --collect-data pptx --hidden-import pypdf --hidden-import cryptography --hidden-import PIL --exclude-module numpy --exclude-module scipy --exclude-module pandas --exclude-module numba --exclude-module llvmlite --exclude-module cv2 --exclude-module torch --exclude-module torchvision --exclude-module matplotlib --exclude-module pygame --exclude-module sympy --exclude-module sklearn --exclude-module tkinter --exclude-module IPython --exclude-module jupyter --exclude-module notebook --exclude-module pytest --exclude-module setuptools --exclude-module pip scripts/pdf_engine.py",
+    "build": "npm run assets:pdfjs && npm run build:renderer && npm run build:main",
+    "package:win": "npm run build && electron-builder --win --config electron-builder.yml",
+    "typecheck": "tsc -p tsconfig.renderer.json --noEmit && tsc -p tsconfig.main.json --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node scripts/run-e2e.mjs",
+    "test:pro": "node scripts/run-pro-e2e.mjs",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "lucide-react": "^1.0.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.18.0",
+    "playwright": "^1.50.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}

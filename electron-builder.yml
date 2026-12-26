@@ -1,0 +1,41 @@
+appId: com.foliopdf.desktop
+productName: Folio PDF
+directories:
+  output: dist-release
+files:
+  - dist/**/*
+  - package.json
+  - THIRD-PARTY-NOTICES.md
+  - "!**/*.map"
+  - "!brief/**"
+  - "!evidence/**"
+  - "!tests/**"
+  - "!scripts/**"
+  - "!src/**"
+  - "!engine-dist/**"
+  - "!engine-build/**"
+extraResources:
+  - from: engine-dist/folio-pdf-engine
+    to: engine
+  - from: scripts/win_ocr.ps1
+    to: engine/win_ocr.ps1
+  - from: THIRD-PARTY-NOTICES.md
+    to: THIRD-PARTY-NOTICES.md
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: dir
+      arch:
+        - x64
+  artifactName: Folio-PDF-Setup-${version}.${ext}
+nsis:
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Folio PDF
