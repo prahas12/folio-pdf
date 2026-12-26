@@ -35,7 +35,7 @@ const pageErrors = [];
 
 function record(name, passed, details = '') {
   results.push({ name, passed, details });
-  console.log(`${passed ? 'PASS' : 'FAIL'} | ${name}${details ? ' — ' + details : ''}`);
+  console.log(`${passed ? 'PASS' : 'FAIL'} | ${name}${details ? ' - ' + details : ''}`);
 }
 
 async function waitForPageRender(page, pageNum, timeoutMs = 15000) {
@@ -344,7 +344,7 @@ try {
   await win.locator('.find-input').press('Enter');
   // Wait for hit 2/2 or 1/2? Wait: pressing Enter after auto-select advances!
   // Let's re-check DESIGN.md: "From page 3 press Ctrl+F, type Beacon and press Enter. Search wraps to the first match. Counter shows 1/2."
-  // Wait: if live search already jumped to 1/2, pressing Enter would advance to 2/2 — let's check what counter reads!
+  // Wait: if live search already jumped to 1/2, pressing Enter would advance to 2/2; let's check what counter reads.
   const counterAfterFirst = await win.locator('.find-counter').textContent();
   // Step back to 1/2 if Enter advanced to 2/2 for the View 07 screenshot matching 07-find.jpg
   if (counterAfterFirst === '2/2') {

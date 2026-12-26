@@ -8,10 +8,10 @@ Built with Electron, React, TypeScript, Mozilla PDF.js, and a local Python PDF e
 
 ## Download (Windows 10/11, 64-bit)
 
-Download the installer from **[Releases](https://github.com/prahas12/folio-pdf/releases)** or grab **[Folio-PDF-Setup-1.1.1.exe](https://github.com/prahas12/folio-pdf/releases/download/v1.1.1/Folio-PDF-Setup-1.1.1.exe)** directly.
+Download the installer from **[Releases](https://github.com/prahas12/folio-pdf/releases)** or grab **[Folio-PDF-Setup-1.1.2.exe](https://github.com/prahas12/folio-pdf/releases/download/v1.1.2/Folio-PDF-Setup-1.1.2.exe)** directly.
 
 - **File size:** 140.0 MB (includes the full offline engine, no Python or Node.js needed)
-- **SHA-256:** `7FB21531BA07A213C8E7FBAF1F690EC61C416DA6A3E4DC3A9923373522A28B64`
+- **SHA-256:** `675315CFD01469E23757E389BC48DD4D3515F900F718030B0EF520E9BB45E22E`
 
 ### Windows SmartScreen
 This free build is not code-signed, so Windows SmartScreen may show *"Windows protected your PC"* the first time you run it. Check that the SHA-256 matches above, then click **More info -> Run anyway**.
@@ -63,7 +63,7 @@ npm run build
 # 4. Freeze the offline Python PDF engine
 npm run build:engine
 
-# 5. Package the Windows installer (dist-release/Folio-PDF-Setup-1.1.1.exe)
+# 5. Package the Windows installer (dist-release/Folio-PDF-Setup-1.1.2.exe)
 $env:CSC_IDENTITY_AUTO_DISCOVERY='false'
 npx electron-builder --win --config electron-builder.yml
 ```

@@ -170,7 +170,7 @@ export function CommandRow({
               className={`cmd-icon-btn ${dirty ? 'is-dirty-save' : ''}`}
               onClick={onSaveAs}
               aria-label="Save a copy"
-              title="Save As (Ctrl+S) — saves to a new file by default"
+              title="Save As (Ctrl+S), saves to a new file by default"
             >
               <Save size={17} strokeWidth={1.8} />
             </button>

@@ -28,7 +28,7 @@ const consoleErrors = [];
 
 function record(name, passed, details = '') {
   results.push({ name, passed: Boolean(passed), details });
-  console.log(`${passed ? 'PASS' : 'FAIL'} | ${name}${details ? ' — ' + details : ''}`);
+  console.log(`${passed ? 'PASS' : 'FAIL'} | ${name}${details ? ' - ' + details : ''}`);
 }
 
 async function waitFrames(page, n = 4) {
@@ -89,7 +89,7 @@ try {
   const aboutText = await win.getByRole('dialog').textContent();
   await win.screenshot({ path: path.join(evidenceDir, 'about-licenses.png') });
   await win.getByRole('dialog').getByRole('button', { name: 'Close' }).first().click();
-  record('About & AGPL/OSS licenses modal (v1.1.1)', Boolean(aboutText?.includes('1.1.1') && aboutText?.includes('AGPL-3.0') && aboutText?.includes('100% offline')));
+  record('About & AGPL/OSS licenses modal (v1.1.2)', Boolean(aboutText?.includes('1.1.2') && aboutText?.includes('AGPL-3.0') && aboutText?.includes('100% offline')));
 
   // 2. Compare single-tab guidance shows "Open second PDF…"
   await win.locator('.all-tools-list .tool-row', { hasText: 'Compare files' }).click();

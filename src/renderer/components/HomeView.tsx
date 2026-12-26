@@ -173,7 +173,7 @@ export function HomeView({
                       </td>
                       <td style={{ color: '#475569' }}>{formatRelativeDate(item.lastOpenedAt)}</td>
                       <td style={{ color: '#475569', fontVariantNumeric: 'tabular-nums' }}>
-                        {item.pageCount ?? '—'}
+                        {item.pageCount ?? '-'}
                       </td>
                       <td>
                         <div className="home-row-actions">

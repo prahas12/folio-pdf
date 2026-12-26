@@ -370,7 +370,7 @@ export interface FolioBridge {
   onFileOpenResult(cb: (result: OpenResult) => void): () => void;
   onConfirmQuitRequest(cb: () => void): () => void;
 
-  // Pro PDF Engine operations (M2–M6 + Compare)
+  // Pro PDF Engine operations (M2-M6 + Compare)
   inspectDocument(
     docId: string,
     opts?: { password?: string; includeSpans?: boolean; includeBlocks?: boolean; includeImages?: boolean; pageIndex?: number }

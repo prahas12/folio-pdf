@@ -34,7 +34,7 @@ results = []
 
 def check(name, cond, detail=""):
     results.append((name, bool(cond), detail))
-    print(f"{'PASS' if cond else 'FAIL'} | {name}" + (f" — {detail}" if detail else ""))
+    print(f"{'PASS' if cond else 'FAIL'} | {name}" + (f" - {detail}" if detail else ""))
 
 try:
     # 1. Ink strokes & multi-line highlight quad round-trip

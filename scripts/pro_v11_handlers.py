@@ -1,5 +1,5 @@
 """
-Folio PDF v1.1 Pro Handlers — modular extension loaded by pdf_engine.py:
+Folio PDF v1.1 Pro Handlers: modular extension loaded by pdf_engine.py:
 - Windows system TTF/OTF font matching (Georgia, Calibri, Arial, Consolas, etc.)
 - Multi-line paragraph reflow editing (no white rectangle overlay)
 - Visual Form Builder (add/delete text, multiline, checkbox, dropdown widgets)
@@ -76,7 +76,7 @@ def match_windows_font(pdf_font_name: str, flags: int = 0) -> tuple[str | None, 
 def check_windows_root_trust(cert: x509.Certificate) -> tuple[bool, str]:
     """Checks offline whether cert is self-signed or issued by a trusted Windows Root CA."""
     if cert.subject == cert.issuer:
-        return False, "Self-signed (local identity — not trusted by a public CA)"
+        return False, "Self-signed (local identity, not trusted by a public CA)"
     try:
         roots = list(ssl.enum_certificates("ROOT"))
         for raw_bytes, encoding, _trust in roots:

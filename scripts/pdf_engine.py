@@ -1,5 +1,5 @@
 """
-Folio PDF — Local Pro PDF Backend (stdin JSON -> stdout JSON)
+Folio PDF - Local Pro PDF Backend (stdin JSON -> stdout JSON)
 Uses PyMuPDF (AGPL-3.0), pypdf (BSD), python-docx (MIT), python-pptx (MIT),
 Pillow (HPND), cryptography (Apache-2.0/BSD), and Windows.Media.Ocr (local OS).
 
@@ -947,7 +947,7 @@ def cmd_edit_text(payload: dict[str, Any]) -> dict[str, Any]:
 
 
 def cmd_add_text(payload: dict[str, Any]) -> dict[str, Any]:
-    """Explicitly separate 'Add text' action — places new selectable text without erasing existing content."""
+    """Explicitly separate 'Add text' action: places new selectable text without erasing existing content."""
     input_path = payload["inputPath"]
     output_path = payload["outputPath"]
     page_index = int(payload["pageIndex"])
@@ -1628,7 +1628,7 @@ def cmd_apply_redaction(payload: dict[str, Any]) -> dict[str, Any]:
 
 
 def cmd_sign_visual(payload: dict[str, Any]) -> dict[str, Any]:
-    """Places a visual signature stamp image only — NOT a cryptographic certificate signature."""
+    """Places a visual signature stamp image only (NOT a cryptographic certificate signature)."""
     input_path = payload["inputPath"]
     output_path = payload["outputPath"]
     page_index = int(payload["pageIndex"])

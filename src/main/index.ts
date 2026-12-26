@@ -469,7 +469,7 @@ function registerIpcHandlers(): void {
   });
   ipcMain.handle('window:isMaximized', () => mainWindow?.isMaximized() ?? false);
 
-  // ==================== PRO PDF ENGINE IPC (M2–M6 + Compare) ====================
+  // ==================== PRO PDF ENGINE IPC (M2-M6 + Compare) ====================
 
   ipcMain.handle('pdf:inspect', async (_event, docId: unknown, opts?: Record<string, unknown>): Promise<DocumentInspection> => {
     const entry = requireDoc(docId);

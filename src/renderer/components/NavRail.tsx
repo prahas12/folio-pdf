@@ -156,7 +156,7 @@ export function NavRail({
           }}
         />
         <span className="rail-page-total" aria-label={`of ${numPages} pages`}>
-          {ready ? numPages : '—'}
+          {ready ? numPages : '-'}
         </span>
 
         <button

@@ -37,16 +37,16 @@ export function AboutModal({ version, onClose }: AboutModalProps) {
         <div style={{ fontSize: 12.5, color: '#334155', lineHeight: 1.55 }}>
           <strong>Included open-source &amp; local components:</strong>
           <ul className="warn-list" style={{ marginTop: 6 }}>
-            <li>Electron, React, TypeScript, Vite — MIT</li>
-            <li>Mozilla PDF.js (<code>pdfjs-dist</code>) — Apache-2.0</li>
-            <li><code>lucide-react</code> icons — ISC</li>
-            <li><code>exceljs</code> (<code>.xlsx</code> export) — MIT</li>
-            <li><code>pypdf</code> — BSD-3-Clause</li>
-            <li><code>python-docx</code> &amp; <code>python-pptx</code> — MIT</li>
-            <li><code>cryptography</code> (X.509 / PKCS#7 / PKCS#12) — Apache-2.0 / BSD</li>
-            <li><code>Pillow</code> — HPND</li>
-            <li><strong>PyMuPDF (MuPDF) — AGPL-3.0</strong> (free for local/personal/AGPL use; commercial closed-source redistribution requires an Artifex license or permissive replacement)</li>
-            <li>Windows OCR (<code>Windows.Media.Ocr</code>) — built-in OS recognizer</li>
+            <li>Electron, React, TypeScript, Vite (MIT)</li>
+            <li>Mozilla PDF.js (<code>pdfjs-dist</code>, Apache-2.0)</li>
+            <li><code>lucide-react</code> icons (ISC)</li>
+            <li><code>exceljs</code> (<code>.xlsx</code> export, MIT)</li>
+            <li><code>pypdf</code> (BSD-3-Clause)</li>
+            <li><code>python-docx</code> &amp; <code>python-pptx</code> (MIT)</li>
+            <li><code>cryptography</code> (X.509 / PKCS#7 / PKCS#12, Apache-2.0 / BSD)</li>
+            <li><code>Pillow</code> (HPND)</li>
+            <li><strong>PyMuPDF (MuPDF, AGPL-3.0)</strong> (free for local/personal/AGPL use; commercial closed-source redistribution requires an Artifex license or permissive replacement)</li>
+            <li>Windows OCR (<code>Windows.Media.Ocr</code>, built-in OS recognizer)</li>
           </ul>
         </div>
 

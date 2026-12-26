@@ -1,5 +1,5 @@
 """
-Independent verification proof suite for Folio PDF Pro backend (Milestones 2–6).
+Independent verification proof suite for Folio PDF Pro backend (Milestones 2-6).
 Never modifies brief/fixtures/North-Pier.pdf.
 """
 import hashlib
@@ -41,7 +41,7 @@ results = []
 
 def check(name, cond, detail=""):
     results.append((name, bool(cond), detail))
-    print(f"{'PASS' if cond else 'FAIL'} | {name}" + (f" — {detail}" if detail else ""))
+    print(f"{'PASS' if cond else 'FAIL'} | {name}" + (f" - {detail}" if detail else ""))
 
 try:
     # 1. Inspect North-Pier.pdf

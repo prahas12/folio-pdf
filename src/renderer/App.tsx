@@ -979,7 +979,7 @@ export function App() {
               );
               if (ann.type === 'note') {
                 setInspectorPanel('comments');
-                showNotice('Sticky note placed — type your note in the Comments panel.');
+                showNotice('Sticky note placed. Type your note in the Comments panel.');
               }
             }}
             onAddRedaction={(pageIndex: number, rect: PdfRect) => {

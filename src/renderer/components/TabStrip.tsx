@@ -90,7 +90,7 @@ export function TabStrip({
                 aria-selected={active}
                 className="tab-title-btn"
                 onClick={() => onSelectTab(tab.tabId)}
-                title={`${tab.path || tab.name}${tab.dirty ? ' — Unsaved changes' : ''}`}
+                title={`${tab.path || tab.name}${tab.dirty ? ' (Unsaved changes)' : ''}`}
               >
                 {tab.dirty && <span className="tab-dirty-dot" aria-label="unsaved changes">• </span>}
                 {tab.name}

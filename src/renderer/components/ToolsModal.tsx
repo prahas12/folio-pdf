@@ -344,7 +344,7 @@ export function ToolsModal({
               </div>
               {patternHits.length > 0 && (
                 <div className="comment-meta">
-                  Queued from scan: <strong>{patternHits.length}</strong> hit(s) — {Array.from(new Set(patternHits.map((h) => `${h.kind}: ${h.text}`))).slice(0, 4).join(', ')}{patternHits.length > 4 ? '…' : ''}
+                  Queued from scan: <strong>{patternHits.length}</strong> hit(s): {Array.from(new Set(patternHits.map((h) => `${h.kind}: ${h.text}`))).slice(0, 4).join(', ')}{patternHits.length > 4 ? '...' : ''}
                   {' '}<button type="button" className="inline-link-btn" onClick={() => setPatternHits([])}>Clear</button>
                 </div>
               )}

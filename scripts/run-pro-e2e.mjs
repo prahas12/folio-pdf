@@ -34,7 +34,7 @@ const consoleErrors = [];
 
 function record(name, passed, details = '') {
   results.push({ name, passed: Boolean(passed), details });
-  console.log(`${passed ? 'PASS' : 'FAIL'} | ${name}${details ? ' — ' + details : ''}`);
+  console.log(`${passed ? 'PASS' : 'FAIL'} | ${name}${details ? ' - ' + details : ''}`);
 }
 
 async function waitFrames(page, n = 5) {
